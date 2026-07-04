@@ -1,0 +1,8 @@
+[2026-07-03 14:30:00] INFO - Sistema iniciado correctamente.
+[2026-07-03 14:35:12] WARNING - Uso de CPU al 85%.
+[2026-07-03 14:40:05] ERROR - Falla de memoria en el proceso principal.
+2026-07-03 14:45:00 INFO - Faltan corchetes en la fecha, esto deberia fallar.
+[2026-07-03 14:50:00] ALERTA - Nivel de severidad no aceptado.
+[2026-07-03] ERROR - Falta la hora en la fecha.
+[2026-07-03 15:00:00] INFO Mensaje sin el guion separador.
+Línea totalmente sin sentido o vacía.
