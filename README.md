@@ -1,7 +1,6 @@
 # Analizador de Logs y Manejo de Excepciones en Python
 
-**Universidad Francisco Gavidia**  
-**Facultad de Arte y Diseño**  
+
 **Autor:** Alfredo Javier Mejia Cardoza  
 
 ## 1. Introducción y Objetivo
